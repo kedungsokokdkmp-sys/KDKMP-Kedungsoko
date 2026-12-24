@@ -1,0 +1,329 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#b80020">
+
+    <title>Katalog Produk - KDKMP Kedungsoko</title>
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="produk.css">
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<header class="main-header">
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+
+            <a href="index.html" class="navbar-brand brand-logo">
+                <img src="kopdes.jpg" alt="Logo Koperasi">
+                <span>
+                    KDKMP
+                    <small>KEDUNGSOKO</small>
+                </span>
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#mainNavbar"
+                    aria-label="Buka navigasi">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNavbar">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Beranda</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="produk.html">Produk</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="berita.html">Berita</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="kendaraan.html">Kendaraan</a>
+                    </li>
+                    
+                       <li class="nav-item">
+                        <a class="nav-link" href="pupuk.html">pupuk</a>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+</header>
+
+
+
+<!-- ================= SLIDER FOTO PROMOSI ================= -->
+<section class="promo-slider">
+
+    <div id="promoCarousel"
+         class="carousel slide carousel-fade"
+         data-bs-ride="carousel"
+         data-bs-interval="4000"
+         data-bs-pause="false">
+
+        <div class="carousel-inner">
+
+            <!-- FOTO PROMOSI 1 -->
+            <div class="carousel-item active">
+                <img src="promo1.jpeg"
+                     class="d-block w-100"
+                     alt="Promosi Koperasi Kedungsoko">
+            </div>
+
+            <!-- FOTO PROMOSI 2 -->
+            <div class="carousel-item">
+                <img src="promo2.jpeg"
+                     class="d-block w-100"
+                     alt="Kegiatan Koperasi">
+            </div>
+
+            <!-- FOTO PROMOSI 3 -->
+            <div class="carousel-item">
+                <img src="promo3.jpeg"
+                     class="d-block w-100"
+                     alt="Produk Koperasi">
+            </div>
+
+            <!-- FOTO PROMOSI 4 -->
+            <div class="carousel-item">
+                <img src="promo4.jpeg"
+                     class="d-block w-100"
+                     alt="Koperasi Merah Putih">
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= KATALOG ================= -->
+<main class="catalog-section" id="katalog">
+
+    <div class="container">
+
+        <!-- JUDUL -->
+        <div class="catalog-heading text-center">
+
+            <span class="section-label">
+                <i class="bi bi-grid-fill"></i>
+                KATALOG RESMI
+            </span>
+
+            <h2>Katalog Produk Kami</h2>
+
+            <p>
+                Temukan berbagai kebutuhan sehari-hari
+                yang tersedia di KDKMP Koperasi Merah Putih Kedungsoko.
+            </p>
+
+            <div class="heading-line"></div>
+        </div>
+
+
+        <!-- STATISTIK -->
+        <div class="row g-3 catalog-stats">
+
+            <div class="col-6 col-md-4">
+                <div class="stat-box">
+                    <i class="bi bi-box-seam"></i>
+                    <div>
+                        <strong id="totalProducts">0</strong>
+                        <small>Jenis Produk</small>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-4">
+                <div class="stat-box">
+                    <i class="bi bi-tags"></i>
+                    <div>
+                        <strong>2</strong>
+                        <small>Kategori Harga</small>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-4">
+                <div class="stat-box">
+                    <i class="bi bi-shop"></i>
+                    <div>
+                        <strong>Kedungsoko</strong>
+                        <small>Lokasi Koperasi</small>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+
+        <!-- PENCARIAN -->
+        <div class="catalog-toolbar">
+
+            <div class="search-box">
+                <i class="bi bi-search"></i>
+
+                <input type="search"
+                       id="searchProduct"
+                       placeholder="Cari nama produk..."
+                       aria-label="Cari nama produk">
+            </div>
+
+            <button type="button" class="reset-search" id="resetSearch">
+                <i class="bi bi-arrow-counterclockwise"></i>
+                Reset
+            </button>
+
+        </div>
+
+
+        <!-- FILTER -->
+        <div class="filter-buttons">
+
+            <button class="filter-btn active" data-filter="semua">
+                Semua Produk
+            </button>
+
+            <button class="filter-btn" data-filter="subsidi">
+                Subsidi
+            </button>
+
+            <button class="filter-btn" data-filter="non-subsidi">
+                Non Subsidi
+            </button>
+
+            <button class="filter-btn" data-filter="minuman">
+                Minuman
+            </button>
+
+            <button class="filter-btn" data-filter="minyak">
+                Minyak
+            </button>
+
+            <button class="filter-btn" data-filter="pupuk">
+                Pupuk
+            </button>
+
+        </div>
+
+
+        <!-- INFORMASI HASIL -->
+        <div class="result-information">
+            <span id="resultCount">Menampilkan produk</span>
+            <span><i class="bi bi-shield-check"></i> Katalog Koperasi</span>
+        </div>
+
+
+        <!-- PRODUK AKAN DIBUAT OTOMATIS OLEH JAVASCRIPT -->
+        <div class="row g-4" id="productContainer"></div>
+
+
+        <!-- JIKA TIDAK ADA PRODUK -->
+        <div class="empty-message" id="emptyMessage" hidden>
+            <i class="bi bi-search"></i>
+            <h4>Produk Tidak Ditemukan</h4>
+            <p>Silakan coba kata kunci atau kategori lainnya.</p>
+        </div>
+
+
+        <!-- CATATAN -->
+        <div class="catalog-note">
+            <i class="bi bi-info-circle-fill"></i>
+            Harga produk dapat berubah sewaktu-waktu.
+            Silakan hubungi koperasi untuk informasi harga terbaru.
+        </div>
+
+
+        <!-- KEMBALI -->
+        <div class="back-home">
+            <a href="index.html">
+                <i class="bi bi-arrow-left"></i>
+                Kembali ke Beranda
+            </a>
+        </div>
+
+    </div>
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+    <div class="container">
+
+        <div class="row g-4">
+
+            <div class="col-md-7">
+                <div class="footer-brand">
+                    <img src="kopdes.jpg" alt="Logo Koperasi">
+
+                    <div>
+                        <h4>KDKMP KEDUNGSOKO</h4>
+                        <small>Koperasi Merah Putih</small>
+                    </div>
+                </div>
+
+                <p class="footer-description">
+                    Bersama membangun ekonomi desa melalui
+                    pelayanan koperasi yang bermanfaat bagi
+                    anggota dan masyarakat.
+                </p>
+            </div>
+
+            <div class="col-md-5 text-md-end">
+                <h5>Menu Website</h5>
+
+                <div class="footer-links">
+                    <a href="index.html">Beranda</a>
+                    <a href="produk.html">Produk</a>
+                    <a href="kendaraan.html">Kendaraan</a>
+                     <a href="berita.html">Berita</a>
+                    <a href="index.html#kontak">Kontak</a>
+                </div>
+            </div>
+
+        </div>
+
+        <hr>
+
+        <div class="copyright">
+            © 2026 KDKMP Koperasi Merah Putih Kedungsoko.
+            Semua Hak Dilindungi.
+        </div>
+
+    </div>
+</footer>
+
+
+<!-- BOOTSTRAP JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- JAVASCRIPT SKELETON -->
+<script src="skeleton.js"></script>
+<!-- JAVASCRIPT PRODUK -->
+<script src="produk.js"></script>
+
+</body>
+</html>

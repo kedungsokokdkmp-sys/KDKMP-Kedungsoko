@@ -1,0 +1,275 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f6f7f9;
+    color: #252525;
+}
+
+/* NAVBAR */
+.navbar-kopdes {
+    background: linear-gradient(110deg, #a9001c, #df002b);
+    padding: 13px 0;
+    box-shadow: 0 4px 15px rgba(0,0,0,.12);
+}
+
+.logo {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+    border-radius: 50%;
+    background: white;
+    padding: 4px;
+}
+
+.brand-name {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.3;
+    font-size: 14px;
+}
+
+.brand-name strong {
+    color: white;
+}
+
+.brand-name small {
+    color: #ffe0e5;
+    font-size: 10px;
+    letter-spacing: 3px;
+    margin-top: 3px;
+}
+
+.btn-home {
+    border-radius: 7px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* HERO */
+.hero {
+    background: linear-gradient(120deg, #a9001c, #e0002b);
+    color: white;
+    padding: 75px 15px 100px;
+}
+
+.hero-label {
+    color: #ffe4a3;
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: 700;
+}
+
+.hero h1 {
+    font-size: clamp(30px, 5vw, 45px);
+    font-weight: 800;
+    margin: 15px 0;
+    line-height: 1.3;
+}
+
+.hero h1 span {
+    display: block;
+    color: #ffdce3;
+}
+
+.hero p {
+    max-width: 600px;
+    margin: auto;
+    color: #ffe9ed;
+    font-size: 14px;
+}
+
+.hero-line {
+    width: 65px;
+    height: 4px;
+    background: white;
+    margin: 25px auto 0;
+    border-radius: 5px;
+}
+
+/* CONTENT */
+.kendaraan-section {
+    margin-top: -40px;
+    position: relative;
+    padding: 35px 25px 65px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 8px 30px rgba(0,0,0,.06);
+}
+
+.section-heading {
+    margin-bottom: 30px;
+}
+
+.section-heading span {
+    color: #c90024;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.section-heading h2 {
+    font-size: 27px;
+    font-weight: 800;
+    margin: 7px 0;
+}
+
+.section-heading p {
+    font-size: 13px;
+    color: #777;
+}
+
+/* VEHICLE CARD */
+.vehicle-card {
+    height: 100%;
+    overflow: hidden;
+    background: white;
+    border: 1px solid #eee;
+    border-radius: 13px;
+    transition: .3s ease;
+}
+
+.vehicle-card:hover {
+    transform: translateY(-6px);
+    border-color: #d9002a;
+    box-shadow: 0 12px 28px rgba(201,0,36,.10);
+}
+
+.vehicle-image {
+    width: 100%;
+    height: 225px;
+    overflow: hidden;
+    background: #f0f0f0;
+}
+
+.vehicle-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .4s ease;
+}
+
+.vehicle-card:hover .vehicle-image img {
+    transform: scale(1.05);
+}
+
+.vehicle-content {
+    padding: 22px;
+}
+
+.vehicle-category {
+    display: inline-block;
+    color: #c90024;
+    background: #fff0f2;
+    padding: 6px 10px;
+    border-radius: 5px;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: .5px;
+}
+
+.vehicle-content h3 {
+    font-size: 19px;
+    font-weight: 700;
+    margin: 15px 0 10px;
+}
+
+.vehicle-content p {
+    color: #777;
+    font-size: 12px;
+    line-height: 1.9;
+    margin: 0;
+}
+
+/* FOOTER */
+.footer {
+    margin-top: 45px;
+    padding: 35px 15px;
+    background: #242424;
+    text-align: center;
+    color: white;
+}
+
+.footer img {
+    width: 65px;
+    height: 65px;
+    padding: 4px;
+    object-fit: contain;
+    background: white;
+    border-radius: 50%;
+    margin-bottom: 12px;
+}
+
+.footer h5 {
+    font-size: 15px;
+    font-weight: 800;
+}
+
+.footer h5 span {
+    color: #ff405b;
+}
+
+.footer p {
+    color: #aaa;
+    font-size: 12px;
+}
+
+.footer-line {
+    width: 60px;
+    height: 2px;
+    background: #c90024;
+    margin: 15px auto;
+}
+
+.footer small {
+    color: #aaa;
+    font-size: 11px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 576px) {
+    .hero {
+        padding: 55px 15px 85px;
+    }
+
+    .kendaraan-section {
+        padding: 25px 15px 45px;
+    }
+
+    .section-heading h2 {
+        font-size: 22px;
+    }
+
+    .vehicle-image {
+        height: 210px;
+    }
+
+    .brand-name {
+        font-size: 12px;
+    }
+
+    .logo {
+        width: 46px;
+        height: 46px;
+    }
+}
+
+/* FADE UP ANIMATION */
+
+.fade-up {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.9s ease, transform 0.9s ease;
+}
+
+.fade-up.show {
+    opacity: 1;
+    transform: translateY(0);
+}

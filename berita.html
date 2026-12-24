@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Informasi dan berita Koperasi Desa Merah Putih Kedungsoko.">
+    <title>Berita - Koperasi Merah Putih Kedungsoko</title>
+    <link rel="stylesheet" href="berita.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container navbar">
+            <a href="index.html" class="brand">
+                <img src="kopdes.jpg" alt="Logo Koperasi">
+                <div>
+                    <strong>KOPERASI DESA</strong>
+                    <span>MERAH PUTIH KEDUNGSOKO</span>
+                </div>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">☰</button>
+
+            <nav class="nav-menu" id="navMenu">
+                <a href="index.html">Beranda</a>
+                <a href="produk.html">Produk</a>
+                <a href="berita.html" class="active">Berita</a>
+                  <a href="kendaraan.html">Kendaraan</a>
+                    <a href="pupuk.html">Pupuk</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO BERITA -->
+    <section class="news-hero">
+        <div class="container">
+            <span class="eyebrow">INFORMASI DAN KEGIATAN</span>
+            <h1>Berita Koperasi<br><span>Merah Putih Kedungsoko</span></h1>
+            <p>
+                Ikuti informasi, perkembangan, kegiatan, dan kabar terbaru
+                Koperasi Desa Merah Putih Kedungsoko.
+            </p>
+        </div>
+    </section>
+
+    <!-- KONTEN BERITA -->
+    <main class="container news-main">
+
+        <div class="section-heading">
+            <div>
+                <span class="section-label">KABAR KOPERASI</span>
+                <h2>Informasi Terbaru</h2>
+                <p>Berbagai informasi seputar kegiatan dan pelayanan koperasi.</p>
+            </div>
+        </div>
+
+      <div class="news-tools">
+    <input
+        type="search"
+        id="searchNews"
+        placeholder="Cari berita..."
+        aria-label="Cari berita"
+    >
+</div>
+
+        </div>
+
+        <!-- BERITA UTAMA -->
+        <section class="featured-news">
+            <div class="featured-image">
+                <img src="fbar.jpeg" alt="Ilustrasi bangunan koperasi">
+                <span>BERITA UTAMA</span>
+            </div>
+
+            <div class="featured-content">
+                <span class="news-category">operasional</span>
+                <h2>Pembukaan kdkmp desa kengsoko pada tangal 23 november 2026,senin</h2>
+                <p>
+                    Koperasi Desa Merah Putih Kedungsoko hadir sebagai wadah
+                    untuk mendukung kegiatan ekonomi masyarakat desa melalui
+                    pelayanan dan penyediaan berbagai kebutuhan masyarakat.
+                </p>
+                <a href="#daftarBerita" class="read-more">Lihat Berita Lainnya →</a>
+            </div>
+        </section>
+
+        <!-- DAFTAR BERITA -->
+        <section class="news-list-section" id="daftarBerita">
+            <div class="news-grid" id="newsGrid">
+
+                <article class="news-card"
+                    data-category="kegiatan"
+                    data-title="kegiatan dan pelayanan koperasi kedungsoko">
+
+                    <div class="news-image">
+                        <img src="kdkmp1.jpeg" alt="Koperasi Kedungsoko">
+                    </div>
+
+                    <div class="news-content">
+                        <span class="news-category">BANGUNAN KDKMP KEDUNGSOKO</span>
+                        <h3>Bangunan kdkmp kedungsoko</h3>
+                        <p>
+                            Informasi mengenai kegiatan pelayanan koperasi
+                            untuk membantu memenuhi kebutuhan masyarakat desa.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="news-card"
+                    data-category="informasi"
+                    data-title="peran koperasi dalam mendukung ekonomi masyarakat">
+
+                    <div class="news-image">
+                        <img src="berita1.webp" alt="Logo Koperasi Merah Putih">
+                    </div>
+
+                    <div class="news-content">
+                        <span class="news-category">INFORMASI</span>
+                        <h3>    Apresiasi KDKMP Berprestasi, Bupati Marhaen:
+                        Saya Ingin Koperasi di Nganjuk Sehat, Kuat,
+                        dan Produktif</h3>
+                        <p>
+                                Dalam arahannya, Bupati Marhaen menyampaikan
+                        kebanggaannya atas berbagai capaian KDKMP
+                        Kabupaten Nganjuk sejak tahap awal pembentukan
+                        hingga operasional.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="news-card"
+                    data-category="produk"
+                    data-title="mengenal produk kebutuhan pokok koperasi">
+
+                    <div class="news-image">
+                        <img src="berita2.jpg" alt="Produk beras SPHP">
+                    </div>
+
+                    <div class="news-content">
+                        <span class="news-category">penyaluran subsidi</span>
+                        <h3> Penyaluran Pupuk Bersubsidi Lewat Koperasi</h3>
+                        <p>
+                              Penyaluran pupuk bersubsidi diperluas untuk
+                        menghadapi musim tanam 2027.
+                        </p>
+                        <a href="produk.html" class="read-more">Lihat Produk →</a>
+                    </div>
+                </article>
+
+            </div>
+
+            <p class="empty-message" id="emptyMessage" style="display:none;">
+                Berita tidak ditemukan.
+            </p>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div>
+                <h3>Koperasi Desa Merah Putih Kedungsoko</h3>
+                <p>Bersama membangun ekonomi dan kesejahteraan masyarakat desa.</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="index.html">Beranda</a>
+                <a href="produk.html">Produk</a>
+                <a href="berita.html">Berita</a>
+                <a href="index.html#kontak">Kontak</a>
+            </div>
+        </div>
+
+        <div class="copyright">
+            © 2026 Koperasi Desa Merah Putih Kedungsoko. Semua Hak Dilindungi.
+        </div>
+    </footer>
+
+    
+    <script src="berita.js"></script>
+</body>
+</html>

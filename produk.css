@@ -1,0 +1,1261 @@
+
+/* =========================================
+   KDKMP KEDUNGSOKO - PRODUK CSS
+========================================= */
+
+:root {
+    --primary: #b80020;
+    --primary-dark: #850019;
+    --text: #24232a;
+    --muted: #777;
+    --light: #ffffff;
+    --border: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Manrope', sans-serif;
+    color: var(--text);
+    background: #ffffff;
+}
+
+/* NAVBAR */
+
+.main-header {
+    background: #fff;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 18px rgba(0,0,0,.06);
+}
+
+.navbar {
+    min-height: 82px;
+}
+
+.brand-logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--primary);
+    font-size: 21px;
+    font-weight: 800;
+    line-height: 1.1;
+}
+
+.brand-logo:hover {
+    color: var(--primary);
+}
+
+.brand-logo img {
+    width: 49px;
+    height: 49px;
+    object-fit: contain;
+}
+
+.brand-logo small {
+    display: block;
+    font-size: 10px;
+    letter-spacing: 2px;
+    margin-top: 5px;
+}
+
+.nav-menu,
+.navbar-nav {
+    gap: 8px;
+}
+
+.nav-link {
+    color: #444 !important;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 12px 14px !important;
+    transition: .3s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: var(--primary) !important;
+}
+
+.nav-contact {
+    display: inline-block;
+    padding: 12px 22px;
+    border-radius: 8px;
+    background: var(--primary);
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 800;
+    transition: .3s;
+}
+
+.nav-contact:hover {
+    background: var(--primary-dark);
+    color: rgb(255, 255, 255);
+}
+
+
+
+/* =================================
+   SLIDER FOTO PROMOSI OTOMATIS
+================================= */
+
+.promo-slider {
+    width: 100%;
+    overflow: hidden;
+    background: #ffffff;
+}
+
+.promo-slider .carousel,
+.promo-slider .carousel-inner,
+.promo-slider .carousel-item {
+    width: 100%;
+}
+
+.promo-slider .carousel-item {
+    height: 520px;
+    transition: transform 1s ease-in-out,
+                opacity 1s ease-in-out;
+}
+
+.promo-slider .carousel-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+/* TABLET */
+@media (max-width: 991px) {
+    .promo-slider .carousel-item {
+        height: 380px;
+    }
+}
+
+/* HP */
+@media (max-width: 576px) {
+    .promo-slider .carousel-item {
+        height: 230px;
+    }
+
+    .promo-slider .carousel-item img {
+        object-fit: cover;
+    }
+}
+
+
+/* =========================================
+   KATALOG
+========================================= */
+
+.catalog-section {
+    padding: 85px 0;
+    background: #ffffff;
+}
+
+.catalog-heading {
+    max-width: 650px;
+    margin: 0 auto 40px;
+}
+
+.section-label {
+    color: var(--primary);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.catalog-heading h2 {
+    font-size: clamp(29px, 4vw, 39px);
+    font-weight: 800;
+    margin: 15px 0;
+}
+
+.catalog-heading p {
+    font-size: 14px;
+    color: var(--muted);
+    line-height: 1.8;
+}
+
+.heading-line {
+    width: 55px;
+    height: 4px;
+    border-radius: 10px;
+    background: var(--primary);
+    margin: 22px auto 0;
+}
+
+
+/* STATISTIK */
+
+.catalog-stats {
+    margin-bottom: 40px;
+}
+
+.stat-box {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    background: var(--light);
+    border: 1px solid #f5e5e5;
+    border-radius: 12px;
+    padding: 20px;
+    height: 100%;
+}
+
+.stat-box > i {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #fff;
+    color: var(--primary);
+    border-radius: 12px;
+    font-size: 23px;
+}
+
+.stat-box strong {
+    display: block;
+    font-size: 19px;
+    font-weight: 800;
+}
+
+.stat-box small {
+    color: var(--muted);
+    font-size: 11px;
+}
+
+
+/* PENCARIAN */
+
+.catalog-toolbar {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.search-box {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    padding: 0 17px;
+    min-height: 52px;
+    transition: .3s;
+}
+
+.search-box:focus-within {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(184,0,32,.08);
+}
+
+.search-box i {
+    color: var(--primary);
+    font-size: 18px;
+}
+
+.search-box input {
+    width: 100%;
+    height: 48px;
+    border: none;
+    outline: none;
+    font-family: inherit;
+    font-size: 13px;
+}
+
+.reset-search {
+    border: none;
+    border-radius: 8px;
+    background: #f8eeee;
+    color: var(--primary);
+    padding: 15px 19px;
+    font-size: 12px;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+.reset-search:hover {
+    background: var(--primary);
+    color: white;
+}
+
+
+/* FILTER */
+
+.filter-buttons {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 28px;
+}
+
+.filter-btn {
+    padding: 10px 17px;
+    border: 1px solid var(--border);
+    background: white;
+    border-radius: 30px;
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: 700;
+    color: #555;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background: var(--primary);
+    border-color: var(--primary);
+    color: white;
+}
+
+
+/* INFORMASI HASIL */
+
+.result-information {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    color: #888;
+    font-size: 11px;
+    margin-bottom: 22px;
+}
+
+.result-information i {
+    color: #269b62;
+    margin-right: 5px;
+}
+
+
+/* =========================================
+   KARTU PRODUK
+========================================= */
+
+.product-card {
+    height: 100%;
+    background: white;
+    border: 1px solid #eee8e8;
+    border-radius: 13px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 35px rgba(100,0,20,.10);
+}
+
+.product-image {
+    position: relative;
+    height: 215px;
+    overflow: hidden;
+    background: #faf7f7;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: contain;
+    padding: 12px;
+    transition: transform .5s;
+}
+
+.product-card:hover .product-image img {
+    transform: scale(1.07);
+}
+
+.product-label {
+    position: absolute;
+    top: 13px;
+    left: 13px;
+    padding: 7px 11px;
+    border-radius: 5px;
+    background: #18894d;
+    color: white;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: .6px;
+}
+
+.product-label.non-subsidi {
+    background: #b80020;
+}
+
+.product-info {
+    padding: 20px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.product-info > small {
+    color: #a0a0a0;
+    font-size: 9px;
+    letter-spacing: 1px;
+    font-weight: 800;
+    margin-bottom: 9px;
+}
+
+.product-info h3 {
+    font-size: 15px;
+    font-weight: 800;
+    line-height: 1.5;
+    min-height: 45px;
+    margin: 0 0 10px;
+}
+
+.product-price {
+    color: var(--primary);
+    font-size: 19px;
+    font-weight: 800;
+    margin: 0;
+}
+
+.product-unit {
+    font-size: 11px;
+    color: #999;
+    margin: 4px 0 17px;
+}
+
+.buy-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+    padding: 12px;
+    margin-top: auto;
+    background: var(--primary);
+    color: white;
+    border-radius: 7px;
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: 800;
+    transition: .3s;
+}
+
+.buy-button:hover {
+    background: var(--primary-dark);
+    color: white;
+}
+
+
+/* PRODUK TIDAK DITEMUKAN */
+
+.empty-message {
+    text-align: center;
+    padding: 65px 20px;
+    background: #fffafa;
+    border-radius: 13px;
+    margin-top: 25px;
+}
+
+.empty-message[hidden] {
+    display: none !important;
+}
+
+.empty-message i {
+    color: #d3b5b8;
+    font-size: 48px;
+}
+
+.empty-message h4 {
+    margin-top: 15px;
+    font-size: 18px;
+    font-weight: 800;
+}
+
+.empty-message p {
+    color: #888;
+    font-size: 13px;
+}
+
+
+/* CATATAN */
+
+.catalog-note {
+    margin-top: 45px;
+    background: #fff8ec;
+    color: #88672c;
+    padding: 17px 20px;
+    border-radius: 8px;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.catalog-note i {
+    margin-right: 7px;
+}
+
+
+/* KEMBALI */
+
+.back-home {
+    text-align: center;
+    margin-top: 35px;
+}
+
+.back-home a {
+    color: var(--primary);
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.back-home a:hover {
+    color: var(--primary-dark);
+}
+
+
+/* =========================================
+   PROMOSI BAWAH
+========================================= */
+
+.bottom-promo {
+    background: linear-gradient(120deg, #8c001a, #c91836);
+    padding: 55px 0;
+    color: white;
+}
+
+.bottom-promo-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.bottom-promo-content span {
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    color: #ffd3d8;
+}
+
+.bottom-promo-content h2 {
+    font-size: clamp(22px, 3vw, 31px);
+    font-weight: 800;
+    margin: 12px 0;
+}
+
+.bottom-promo-content p {
+    font-size: 13px;
+    color: rgba(255,255,255,.8);
+    margin: 0;
+}
+
+.bottom-promo-content > a {
+    flex-shrink: 0;
+    display: inline-flex;
+    gap: 12px;
+    align-items: center;
+    padding: 14px 22px;
+    border-radius: 8px;
+    background: white;
+    color: var(--primary);
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.bottom-promo-content > a:hover {
+    background: #ffe6e9;
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.footer {
+    background: #19191f;
+    padding: 55px 0 20px;
+    color: white;
+}
+
+.footer-brand {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin-bottom: 18px;
+}
+
+.footer-brand img {
+    width: 52px;
+    height: 52px;
+    object-fit: contain;
+    background: white;
+    padding: 4px;
+    border-radius: 8px;
+}
+
+.footer-brand h4 {
+    font-size: 16px;
+    font-weight: 800;
+    margin: 0;
+}
+
+.footer-brand small {
+    color: #bbb;
+    font-size: 11px;
+}
+
+.footer-description {
+    max-width: 450px;
+    color: #aaa;
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+.footer h5 {
+    font-size: 14px;
+    font-weight: 800;
+    margin-bottom: 18px;
+}
+
+.footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 17px;
+}
+
+.footer-links a {
+    color: #bbb;
+    text-decoration: none;
+    font-size: 12px;
+}
+
+.footer-links a:hover {
+    color: white;
+}
+
+.footer hr {
+    border-color: #444;
+    margin: 35px 0 20px;
+}
+
+.copyright {
+    color: #888;
+    text-align: center;
+    font-size: 11px;
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   RESPONSIVE HP DAN TABLET
+========================================= */
+
+@media (max-width: 991px) {
+
+    .navbar-nav {
+        align-items: stretch !important;
+        padding: 15px 0;
+    }
+
+    .nav-contact {
+        display: block;
+        text-align: center;
+    }
+
+    .promo-hero {
+        min-height: 530px;
+    }
+
+    .promo-overlay {
+        background: rgba(75,0,15,.78);
+    }
+}
+
+@media (max-width: 767px) {
+
+    .promo-hero {
+        min-height: 570px;
+    }
+
+    .promo-content {
+        padding-top: 65px;
+    }
+
+    .promo-text h1 {
+        font-size: 36px;
+    }
+
+    .promo-text p {
+        font-size: 13px;
+    }
+
+    .promo-bottom {
+        gap: 12px;
+        margin-top: 45px;
+        flex-direction: column;
+    }
+
+    .catalog-section {
+        padding: 60px 0;
+    }
+
+    .catalog-toolbar {
+        flex-wrap: wrap;
+    }
+
+    .search-box {
+        flex-basis: 100%;
+    }
+
+    .filter-buttons {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        padding-bottom: 12px;
+        scrollbar-width: thin;
+    }
+
+    .filter-btn {
+        white-space: nowrap;
+    }
+
+    .result-information {
+        font-size: 10px;
+    }
+
+    .product-image {
+        height: 200px;
+    }
+
+    .bottom-promo-content {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .footer-links {
+        justify-content: flex-start;
+    }
+}
+
+@media (max-width: 400px) {
+
+    .promo-text h1 {
+        font-size: 31px;
+    }
+
+    .promo-buttons {
+        flex-direction: column;
+    }
+
+    .btn-promo-primary,
+    .btn-promo-outline {
+        width: 100%;
+    }
+}
+
+/* SKELETON LOADING PRODUK */
+.product-skeleton {
+    background: #fff;
+    border-radius: 15px;
+    padding: 15px;
+    border: 1px solid #eee;
+    overflow: hidden;
+}
+
+.product-skeleton-image,
+.product-skeleton-line {
+    background: linear-gradient(
+        90deg,
+        #eeeeee 25%,
+        #f7f7f7 50%,
+        #eeeeee 75%
+    );
+    background-size: 200% 100%;
+    animation: skeletonLoading 1.5s infinite;
+    border-radius: 8px;
+}
+
+.product-skeleton-image {
+    width: 100%;
+    height: 180px;
+    margin-bottom: 15px;
+}
+
+.product-skeleton-line {
+    height: 14px;
+    margin-bottom: 10px;
+}
+
+.product-skeleton-line.medium {
+    width: 70%;
+}
+
+.product-skeleton-line.short {
+    width: 40%;
+}
+
+@keyframes skeletonLoading {
+    0% {
+        background-position: 200% 0;
+    }
+
+    100% {
+        background-position: -200% 0;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .product-skeleton-image,
+    .product-skeleton-line {
+        animation: none;
+    }
+}
+
+
+/* =========================================
+   SKELETON LOADING KDKMP KEDUNGSOKO
+========================================= */
+
+:root {
+    --skeleton-base: #eeeeee;
+    --skeleton-highlight: #f8f8f8;
+}
+
+/* ANIMASI SHIMMER */
+@keyframes skeletonShimmer {
+    0% {
+        background-position: -500px 0;
+    }
+
+    100% {
+        background-position: 500px 0;
+    }
+}
+
+.skeleton {
+    position: relative;
+    overflow: hidden;
+    background: var(--skeleton-base) !important;
+    color: transparent !important;
+    border-color: transparent !important;
+    pointer-events: none;
+    user-select: none;
+}
+
+.skeleton::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        var(--skeleton-highlight),
+        transparent
+    );
+    background-size: 500px 100%;
+    animation: skeletonShimmer 1.4s infinite linear;
+    z-index: 5;
+}
+
+.skeleton * {
+    visibility: hidden !important;
+}
+
+/* =========================================
+   NAVBAR
+========================================= */
+
+.main-header.is-loading .navbar-brand img {
+    opacity: 0;
+}
+
+.main-header.is-loading .navbar-brand {
+    width: 170px;
+    height: 48px;
+    background: var(--skeleton-base);
+    border-radius: 8px;
+}
+
+.main-header.is-loading .nav-link {
+    width: 65px;
+    height: 18px;
+    margin: 8px;
+    border-radius: 5px;
+    background: var(--skeleton-base);
+    color: transparent !important;
+}
+
+/* =========================================
+   SLIDER PROMOSI
+========================================= */
+
+.promo-slider.is-loading {
+    background: var(--skeleton-base);
+    min-height: 250px;
+    position: relative;
+    overflow: hidden;
+}
+
+.promo-slider.is-loading .carousel-inner {
+    visibility: hidden;
+}
+
+.promo-slider.is-loading::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #ffffff80,
+        transparent
+    );
+    background-size: 500px 100%;
+    animation: skeletonShimmer 1.4s infinite linear;
+}
+
+/* =========================================
+   JUDUL KATALOG
+========================================= */
+
+.catalog-heading.is-loading .section-label {
+    display: inline-block;
+    width: 150px;
+    height: 25px;
+    border-radius: 20px;
+    background: var(--skeleton-base);
+    color: transparent;
+}
+
+.catalog-heading.is-loading h2 {
+    width: 280px;
+    max-width: 90%;
+    height: 35px;
+    margin: 15px auto;
+    border-radius: 6px;
+    background: var(--skeleton-base);
+    color: transparent;
+}
+
+.catalog-heading.is-loading p {
+    width: 450px;
+    max-width: 90%;
+    height: 18px;
+    margin: 12px auto;
+    border-radius: 5px;
+    background: var(--skeleton-base);
+    color: transparent;
+}
+
+.catalog-heading.is-loading .heading-line {
+    opacity: 0;
+}
+
+/* =========================================
+   STATISTIK
+========================================= */
+
+.catalog-stats.is-loading .stat-box {
+    min-height: 85px;
+    background: var(--skeleton-base);
+    border-radius: 12px;
+    border-color: transparent;
+}
+
+.catalog-stats.is-loading .stat-box i,
+.catalog-stats.is-loading .stat-box strong,
+.catalog-stats.is-loading .stat-box small {
+    visibility: hidden;
+}
+
+/* =========================================
+   PENCARIAN
+========================================= */
+
+.catalog-toolbar.is-loading .search-box {
+    height: 48px;
+    background: var(--skeleton-base);
+    border-radius: 10px;
+}
+
+.catalog-toolbar.is-loading .search-box input,
+.catalog-toolbar.is-loading .search-box i {
+    visibility: hidden;
+}
+
+.catalog-toolbar.is-loading .reset-search {
+    width: 90px;
+    height: 45px;
+    background: var(--skeleton-base);
+    color: transparent;
+    border-color: transparent;
+}
+
+/* =========================================
+   FILTER
+========================================= */
+
+.filter-buttons.is-loading .filter-btn {
+    min-width: 100px;
+    height: 38px;
+    background: var(--skeleton-base);
+    color: transparent;
+    border-color: transparent;
+}
+
+/* =========================================
+   INFORMASI HASIL
+========================================= */
+
+.result-information.is-loading {
+    height: 25px;
+}
+
+.result-information.is-loading span {
+    display: inline-block;
+    width: 130px;
+    height: 16px;
+    background: var(--skeleton-base);
+    border-radius: 5px;
+    color: transparent;
+}
+
+/* =========================================
+   SKELETON PRODUK
+========================================= */
+
+.product-skeleton {
+    width: 100%;
+    height: 100%;
+    min-height: 320px;
+    background: #fff;
+    border: 1px solid #eeeeee;
+    border-radius: 14px;
+    overflow: hidden;
+    padding: 0;
+}
+
+.product-skeleton-image {
+    height: 190px;
+    background: var(--skeleton-base);
+    position: relative;
+    overflow: hidden;
+}
+
+.product-skeleton-info {
+    padding: 16px;
+}
+
+.product-skeleton-line {
+    height: 13px;
+    margin-bottom: 12px;
+    background: var(--skeleton-base);
+    border-radius: 5px;
+    position: relative;
+    overflow: hidden;
+}
+
+.product-skeleton-line::after,
+.product-skeleton-image::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        var(--skeleton-highlight),
+        transparent
+    );
+    background-size: 500px 100%;
+    animation: skeletonShimmer 1.4s infinite linear;
+}
+
+.product-skeleton-line.short {
+    width: 55%;
+}
+
+.product-skeleton-line.medium {
+    width: 75%;
+}
+
+.product-skeleton-line.long {
+    width: 100%;
+}
+
+.product-skeleton-line.price {
+    width: 45%;
+    height: 20px;
+    margin-top: 18px;
+}
+
+/* =========================================
+   CATATAN DAN KEMBALI
+========================================= */
+
+.catalog-note.is-loading {
+    height: 55px;
+    background: var(--skeleton-base);
+    border-radius: 10px;
+    color: transparent;
+}
+
+.back-home.is-loading a {
+    display: inline-block;
+    width: 150px;
+    height: 35px;
+    background: var(--skeleton-base);
+    border-radius: 7px;
+    color: transparent;
+}
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.footer.is-loading .footer-brand {
+    width: 250px;
+    height: 55px;
+    background: var(--skeleton-base);
+    border-radius: 8px;
+}
+
+.footer.is-loading .footer-description {
+    width: 90%;
+    height: 45px;
+    background: var(--skeleton-base);
+    border-radius: 6px;
+}
+
+.footer.is-loading h5 {
+    width: 130px;
+    height: 20px;
+    margin-left: auto;
+    background: var(--skeleton-base);
+    border-radius: 5px;
+}
+
+.footer.is-loading .footer-links a {
+    display: inline-block;
+    width: 65px;
+    height: 15px;
+    margin: 5px;
+    background: var(--skeleton-base);
+    border-radius: 4px;
+    color: transparent;
+}
+
+.footer.is-loading .copyright {
+    height: 15px;
+    width: 80%;
+    margin: auto;
+    background: var(--skeleton-base);
+    border-radius: 5px;
+    color: transparent;
+}
+
+/* =========================================
+   TRANSISI
+========================================= */
+
+.skeleton-fade-in {
+    animation: skeletonFadeIn .3s ease;
+}
+
+@keyframes skeletonFadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+/* RESPONSIVE */
+@media (max-width: 576px) {
+    .promo-slider.is-loading {
+        min-height: 170px;
+    }
+
+    .product-skeleton {
+        min-height: 280px;
+    }
+
+    .product-skeleton-image {
+        height: 150px;
+    }
+}
+
+/* =================================
+   SKELETON NAVBAR KDKMP
+================================= */
+
+.main-header.is-loading .brand-logo img {
+    visibility: hidden;
+}
+
+.main-header.is-loading .brand-logo {
+    position: relative;
+}
+
+.main-header.is-loading .brand-logo span,
+.main-header.is-loading .brand-logo small,
+.main-header.is-loading .navbar-nav .nav-link {
+    color: transparent !important;
+    text-shadow: none !important;
+    background: #e5e7eb !important;
+    border-radius: 6px;
+    position: relative;
+    overflow: hidden;
+    animation: navbarShimmer 1.4s infinite linear;
+}
+
+.main-header.is-loading .brand-logo span {
+    display: inline-block;
+    width: 115px;
+    height: 20px;
+}
+
+.main-header.is-loading .brand-logo small {
+    display: block;
+    width: 85px;
+    height: 12px;
+}
+
+.main-header.is-loading .navbar-nav .nav-link {
+    display: inline-block;
+    width: 65px;
+    height: 17px;
+    margin: 5px 8px;
+}
+
+.main-header.is-loading .navbar-toggler {
+    visibility: hidden;
+}
+
+@keyframes navbarShimmer {
+    0% {
+        opacity: .5;
+    }
+    50% {
+        opacity: 1;
+    }
+    100% {
+        opacity: .5;
+    }
+}
